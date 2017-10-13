@@ -1,5 +1,5 @@
 # Spring
-Notes from reading https://docs.spring.io/spring/docs/5.0.1.BUILD-SNAPSHOT/spring-framework-reference/index.html
+Notes from reading [docs](https://docs.spring.io/spring/docs/5.0.1.BUILD-SNAPSHOT/spring-framework-reference/index.html)
 
 Spring is an IoC/DI container
 
@@ -9,9 +9,9 @@ In Spring, the objects that form the backbone of your application and that are m
 ## ApplicationContext
 ApplicationContext Interface represents the Spring's IoC container and is responsible for instantiating, configuring, and assembling Beans.
 
-Use the ApplicationContect.getBean() to get an instance of a Bean
+Use the `ApplicationContect.getBean()` to get an instance of a Bean
 
-```
+```java
 // retrieve configured instance
 PetStoreService service = context.getBean("petStore", PetStoreService.class);
 ```
