@@ -229,3 +229,21 @@ public class BlackListNotifier {
         }
 }
 ```
+
+### Asynchronous Listeners
+If you want a particular listener to process events asynchronously, simply reuse the regular `@Async` support:
+```java
+@EventListener
+@Async
+public void processBlackListEvent(BlackListEvent event) {
+        // BlackListEvent is processed in a separate thread
+}
+```
+
+## Resources
+Spring’s Resource interface is meant to be a more capable interface for abstracting access to low-level resources.
+```java
+Resource template = ctx.getResource("file:///some/resource/path/myTemplate.txt");
+```
+
+## Validation, Data Binding, and Type Conversion
