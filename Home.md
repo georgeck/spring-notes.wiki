@@ -39,10 +39,10 @@ public class AppConfig {
 ```
 
 ## Using the `@Configuration` annotation
-`@Configuration` is a class-level annotation indicating that an object is a source of bean definitions. @Configuration classes declare beans via public @Bean annotated methods.
+`@Configuration` is a class-level annotation indicating that an object is a source of bean definitions. @Configuration classes declare `beans` via public @Bean annotated methods.
 
 ## Bean Scope
-Bean scopes can be defined using the `@Scpae` annotation. Predefined scopes are 
+Bean scopes can be defined using the `@Scope` annotation. Predefined scopes are 
 - Singleton: (Default) Scopes a single bean definition to a single object instance per Spring IoC container.
 - Prototype: Scopes a single bean definition to any number of object instances. 
 - Request: Scopes a single bean definition to the lifecycle of a single HTTP request; that is, each HTTP request has its own instance of a bean created off the back of a single bean definition. Only valid in the context of a web-aware Spring ApplicationContext.
@@ -88,7 +88,7 @@ A bean can also implement any `org.springframework.beans.factory.Aware` derived 
 ## Environment abstraction
 The `Environment` is an abstraction integrated in the container that models two key aspects of the application environment: `profiles` and `properties`.
 
-### Profile
+## Profile
 A `profile` is a named, logical group of bean definitions to be registered with the container only if the given profile is active. 
 
 ```java
@@ -155,6 +155,7 @@ Event handling in the ApplicationContext is provided through the `ApplicationEve
 
 Example of custom event `BlackListEvent`:
 ```java
+// Defining the Event object
 public class BlackListEvent extends ApplicationEvent {
 
         private final String address;
