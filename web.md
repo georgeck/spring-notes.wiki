@@ -1,0 +1,2 @@
+## Spring MVC
+Spring MVC, like many other web frameworks, is designed around the front controller pattern where a central `Servlet`, the `DispatcherServlet`, provides a shared algorithm for request processing while actual work is performed by configurable, delegate components.
